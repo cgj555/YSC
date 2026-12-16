@@ -178,15 +178,7 @@
       "filterable": 0,
       "ext": "https://z.qiqiv.cn/666/json/影视解说.json"
     },
-	  {
-      "key": "py_0_2",
-      "name": "李根影院0.2",
-      "type": 3,
-      "api": "./lib/老陈影院.js",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
+
 	   {
       "name": "📦师兄┃APP",
       "key": "AppV7Dsx",
