@@ -86,18 +86,6 @@
       ]
     },
 	  
-
- {
-      "key": "py_0_2",
-      "name": "李根影院0.2",
-      "type": 3,
-      "api": "./lib/老陈电影.txt",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-
-
 	  
 	      {
       "key": "YunDuo",
