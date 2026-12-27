@@ -22,22 +22,6 @@
             "api": "csp_Douban",
             "searchable": 0
         },
-
-{
-            "name": "瓜子影视",
-            "key": "Guazi",
-            "type": 3,
-            "api": "csp_GuaziAmns",
-            "searchable": 1,
-            "quickSearch": 1,
-           "jar": "https://www.cttv.vip/ys/jar/ctyl.jar",
-            "changeable": 1,
-            "ext": "Guazi"
-        },
-
-
-
-
 	  
      {
             "key": "配置中心",
