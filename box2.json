@@ -87,17 +87,6 @@
     },
 
 
-
-
- {
-      "key": "河豚影视",
-      "name": "气泡鱼 | 免扫4K",
-      "type": 3,
-      "api": "csp_AppHT",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
     {
       "key": "热播影视",
       "name": "热映 | 免扫4K",
@@ -110,59 +99,13 @@
         "url": "http://v.rbotv.cn"
       }
     },
-    {
-      "key": "一起影视",
-      "name": "一起看 | 免扫4K",
-      "type": 3,
-      "api": "csp_AppYQK",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0
-    },
-    {
-      "key": "天鹅",
-      "name": "‌鸿鹄 | 免扫4K",
-      "type": 3,
-      "api": "csp_AppTe",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0
-    },
-    {
-      "key": "看剧么",
-      "name": "观剧么 | 免扫4K",
-      "type": 3,
-      "api": "csp_KanJuMe",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0
-    },
-    {
-      "key": "咕噜",
-      "name": "轱辘 | 免扫4K",
-      "type": 3,
-      "api": "csp_Gulu",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "极影",
-      "name": "极致 | 免扫4K",
-      "type": 3,
-      "api": "./lib/极影.js",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "changeable": 1,
-      "playable": 1,
-      "ext": "http://cmsyun2.qijiyun.vip/api.php/app/"
-    },
+
     {
       "key": "韩圈",
       "name": "韩流 | 免扫4K",
       "type": 3,
       "api": "csp_Hxq",
+	 "jar":"http://cgj333.761123.xyz:38080/tt.png",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
