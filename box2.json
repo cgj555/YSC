@@ -22,6 +22,20 @@
             "api": "csp_Douban",
             "searchable": 0
         },
+
+{
+      "name": "瓜子影视",
+      "key": "Guazi",
+      "type": 3,
+      "api": "csp_GuaziAmns",
+      "searchable": 1,
+      "quickSearch": 1,
+      "jar": "./html/110.png;ae34b27a6f05ce1dbc413f1615ab1960",
+      "changeable": 1,
+      "ext": "Guazi"
+    },
+
+	  
 	  
      {
             "key": "配置中心",
