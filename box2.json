@@ -30,7 +30,8 @@
       "api": "csp_GuaziAmns",
       "searchable": 1,
       "quickSearch": 1,
-      "jar": "./html/110.png;ae34b27a6f05ce1dbc413f1615ab1960",
+	"jar": "https://gh-proxy.org/https://raw.githubusercontent.com/cgj444/SDFZ/refs/heads/main/ctyl.jar",
+    "jar": "./html/110.png;ae34b27a6f05ce1dbc413f1615ab1960",
       "changeable": 1,
       "ext": "Guazi"
     },
