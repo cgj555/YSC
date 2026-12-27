@@ -101,16 +101,6 @@
     },
 
     {
-      "key": "韩圈",
-      "name": "韩流 | 免扫4K",
-      "type": 3,
-      "api": "csp_Hxq",
-	 "jar":"http://cgj333.761123.xyz:38080/tt.png",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
       "key": "多多apk",
       "name": "满满 | 免扫4K",
       "type": 3,
