@@ -1903,23 +1903,7 @@
       "url": "http://jx.abplayer.top/?url="
     },
 	  
-    {
-      "name": "1",
-      "type": 0,
-      "url": "https://yparse.ik9.cc/index.php?url=",
-      "ext": {
-        "flag": [
-          "qq",
-          "腾讯",
-          "qiyi",
-          "爱奇艺",
-          "奇艺",
-          "youku",
-          "优酷",
-          "mgtv",
-          "芒果",
-          "letv",  {
-      "name": "老陈1",
+	{"name": "老陈1",
       "type": 0,
       "url": "https://yparse.ik9.cc/index.php?url="
     },
