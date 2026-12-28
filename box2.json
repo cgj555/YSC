@@ -1902,6 +1902,7 @@
       "type": 0,
       "url": "http://jx.abplayer.top/?url="
     },
+	  
     {
       "name": "1",
       "type": 0,
@@ -1917,7 +1918,16 @@
           "优酷",
           "mgtv",
           "芒果",
-          "letv",
+          "letv",  {
+      "name": "老陈1",
+      "type": 0,
+      "url": "https://yparse.ik9.cc/index.php?url="
+    },
+    {
+      "name": "老陈2",
+      "type": 0,
+      "url": "https://jx.yparse.com/index.php?url="
+    }
           "乐视",
           "pptv",
           "PPTV",
@@ -2017,38 +2027,8 @@
       "name": "AB",
       "type": 0,
       "url": "http://jx.abplayer.top/?url="
-    },
-
-
-
-
-
-
-
-
-
-
-
-
-	  
-           {
-      "name": "2",
-      "type": 1,
-      "url": "https://json2.hgyx.vip/home/api?type=ys&uid=2941923&key=efghjlsxABEFHIKMOZ&url=",
-      "header": {
-        "User-Agent": "Dart/2.14 (dart:io)"
-      }
-    },
-    {
-      "name": "3",
-      "type": 0,
-      "url": "https://okjx.cc/?url=",
-      "ext": {
-        "header": {
-          "user-agent": "Mozilla/5.0 (Linux; Android 13; V2049A Build/TP1A.220624.014; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/116.0.0.0 Mobile Safari/537.36"
-        }
-      }
-    }
+    }	  
+          
   ],
   "flags": [
     "youku",
