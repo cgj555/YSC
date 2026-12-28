@@ -1927,19 +1927,6 @@
       "name": "老陈2",
       "type": 0,
       "url": "https://jx.yparse.com/index.php?url="
-    }
-          "乐视",
-          "pptv",
-          "PPTV",
-          "sohu",
-          "bilibili",
-          "哔哩哔哩",
-          "哔哩"
-        ],
-        "header": {
-          "User-Agent": "okhttp/4.1.0"
-        }
-      }
     },
 
 
