@@ -89,7 +89,7 @@
 
 {
       "key": "youku_aes",
-      "name": "优酷AES",
+      "name": "优酷AOS",
       "type": 3,
       "api": "csp_YoukuAES",
       "jar": "./lib/奇异影视.jar",
@@ -97,7 +97,7 @@
     },
     {
       "key": "qiyi_aes",
-      "name": "奇异影视AES",
+      "name": "奇异AOS",
       "type": 3,
       "api": "csp_QiYiAES",
       "jar": "./lib/奇异影视.jar",
@@ -106,14 +106,14 @@
 
     {
       "key": "藤1藤",
-      "name": "天神别腾讯",
+      "name": "腾讯AOS",
       "type": 3,
       "api": "./lib/drpy6.min.js",
       "ext": "https://gh-proxy.com/raw.githubusercontent.com/IY-CPU/IY/main/lib/藤藤.png"
     },
     {
       "key": "茫1茫",
-      "name": "天神别芒果",
+      "name": "芒果AOS",
       "type": 3,
       "api": "./lib/drpy6.min.js",
       "ext": "https://gh-proxy.com/raw.githubusercontent.com/IY-CPU/IY/main/lib/茫茫.png"
