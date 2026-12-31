@@ -807,12 +807,14 @@
       "api": "csp_Jpys",
       "ext": "https://m.hkybqufgh.com,https://m.sizhengxt.com,https://m.9zhoukj.com,https://m.sizhengxt.com,https://m.jiabaide.cn"
     },
-{
-			"key": "子子",
-			"name": "瓜子影.py",
-			"type": 3,
-			"api": "./lib/瓜子[影].py"
-		},
+ {
+      "key": "csp_Gz360",
+      "name": "瓜子┃影视",
+      "type": 3,
+      "searchable": 1,
+      "quickSearch": 0,
+      "api": "csp_Gz360"
+    },
     {
       "key": "柠檬",
       "name": "🌌柠檬🔹蓝光",
